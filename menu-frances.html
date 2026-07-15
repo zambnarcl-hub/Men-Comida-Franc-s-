@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú - Le Petit Bistro</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(135deg, #f5e6d3, #e8d0b8);
+      color: #2c2c2c;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #8b0000;
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #555;
+      font-style: italic;
+      margin-bottom: 30px;
+    }
+    .menu {
+      max-width: 850px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+    .categoria {
+      margin-bottom: 35px;
+    }
+    .categoria h2 {
+      color: #8b0000;
+      border-bottom: 3px solid #d4af37;
+      padding-bottom: 12px;
+      font-size: 1.8em;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 18px 0;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed #ccc;
+    }
+    .item-name {
+      flex: 1;
+      font-size: 1.1em;
+    }
+    .precio {
+      font-weight: bold;
+      color: #006400;
+      font-size: 1.15em;
+      margin-left: 20px;
+    }
+    .descripcion {
+      font-size: 0.95em;
+      color: #666;
+      font-style: italic;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h1>🍷 Le Petit Bistro</h1>
+    <p class="subtitle">Menú Francés • París en tu mesa</p>
+
+    <div class="categoria">
+      <h2>Entradas</h2>
+      <div class="item">
+        <div>
+          <span class="item-name">Escargots a la Borgoña</span>
+          <div class="descripcion">Caracoles con mantequilla de ajo y perejil</div>
+        </div>
+        <span class="precio">$120</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Foie Gras con Chutney</span>
+          <div class="descripcion">Foie gras de pato con compota de higos</div>
+        </div>
+        <span class="precio">$180</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Sopa de Cebolla Gratinada</span>
+          <div class="descripcion">Clásica sopa francesa con queso Emmental</div>
+        </div>
+        <span class="precio">$85</span>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h2>Platos Principales</h2>
+      <div class="item">
+        <div>
+          <span class="item-name">Coq au Vin</span>
+          <div class="descripcion">Pollo cocinado en vino tinto con champiñones y cebolla</div>
+        </div>
+        <span class="precio">$245</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Boeuf Bourguignon</span>
+          <div class="descripcion">Estofado de res en vino tinto con verduras</div>
+        </div>
+        <span class="precio">$260</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Salmón en Costra de Hierbas</span>
+          <div class="descripcion">Con salsa beurre blanc</div>
+        </div>
+        <span class="precio">$220</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Crepes de Champiñones y Gruyère</span>
+          <div class="descripcion">Versión vegetariana</div>
+        </div>
+        <span class="precio">$165</span>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h2>Postres</h2>
+      <div class="item">
+        <div>
+          <span class="item-name">Crème Brûlée</span>
+          <div class="descripcion">Clásico con vainilla de Madagascar</div>
+        </div>
+        <span class="precio">$95</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Profiteroles con Chocolate</span>
+          <div class="descripcion">Rellenos de crema y salsa de chocolate caliente</div>
+        </div>
+        <span class="precio">$110</span>
+      </div>
+      <div class="item">
+        <div>
+          <span class="item-name">Tarte Tatin</span>
+          <div class="descripcion">Tarta invertida de manzana caramelizada</div>
+        </div>
+        <span class="precio">$105</span>
+      </div>
+    </div>
+
+    <div class="categoria">
+      <h2>Bebidas</h2>
+      <div class="item"><span class="item-name">Vino Tinto Bordeaux (copa)</span><span class="precio">$85</span></div>
+      <div class="item"><span class="item-name">Champagne Brut</span><span class="precio">$180</span></div>
+      <div class="item"><span class="item-name">Café au Lait</span><span class="precio">$45</span></div>
+      <div class="item"><span class="item-name">Croissant + Café</span><span class="precio">$70</span></div>
+    </div>
+  </div>
+</body>
+</html>
